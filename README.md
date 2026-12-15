@@ -3,8 +3,8 @@
 [Twinhouse](https://twinhouse.agent.cloud) provides hosted, disposable Snowflake and BigQuery stand-ins ("twinhouses") for AI agents and tests.
 
 Each twinhouse has its own token (`TWINHOUSE_TOKEN`), which the official
-drivers use as the password or access token. A twinhouse lives at most 24
-hours. Both engines are in beta, so check the
+drivers use as the password or access token. A twinhouse lives up to 24
+hours at a time: its expiry is never more than 24 hours away. Both engines are in beta, so check the
 [known gaps](https://twinhouse.agent.cloud/?section=trust) before you rely on a
 result.
 
