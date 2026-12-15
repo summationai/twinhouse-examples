@@ -1,0 +1,15 @@
+# profiles.yml: export TWINHOUSE_TOKEN=<your twinhouse's token>
+twinhouse:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: twin
+      user: dbt
+      password: "{{ env_var('TWINHOUSE_TOKEN') }}"
+      host: twinhouse.agent.cloud
+      port: 443
+      protocol: https
+      database: TWIN
+      schema: PUBLIC
+      threads: 1

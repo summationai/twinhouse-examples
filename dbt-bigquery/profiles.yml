@@ -1,0 +1,14 @@
+# profiles.yml: export TWINHOUSE_TOKEN=<your twinhouse's token>
+# dbt creates the `dbt` dataset itself on the first seed or run.
+twinhouse:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth-secrets
+      token: "{{ env_var('TWINHOUSE_TOKEN') }}"
+      api_endpoint: https://twinhouse.agent.cloud
+      project: twin
+      dataset: dbt
+      location: US
+      threads: 1

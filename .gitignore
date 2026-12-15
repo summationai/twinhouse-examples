@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# dbt
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# Local secrets and OS files
+.env
+.DS_Store

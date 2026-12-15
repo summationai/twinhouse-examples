@@ -1,0 +1,2 @@
+# The guide lists no tested version of the Python client.
+google-cloud-bigquery

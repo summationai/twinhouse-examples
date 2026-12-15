@@ -1,0 +1,2 @@
+# The guide lists no tested dbt version. data_tests in schema.yml needs dbt 1.8+.
+dbt-snowflake>=1.8
